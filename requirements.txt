@@ -1,4 +1,7 @@
 torch
 numpy
 notebook
-
+nbclient
+nbformat
+zarr>=3
+matplotlib

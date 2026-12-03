@@ -8,3 +8,11 @@ __pycache__/
 
 # macOS Finder metadata
 .DS_Store
+
+# Records written by the lessons (versions, metrics)
+/runs/
+
+# data files
+data/
+# Keep the lab's dataset reader and window source code.
+!/pytorch_lab/data/
